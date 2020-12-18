@@ -1,5 +1,6 @@
 # 1. Categories
 * seed database with categories from Arduino example library 
+* 
 
 # 2. Projects
 * seed database with projects code base on category from Arduino example library
