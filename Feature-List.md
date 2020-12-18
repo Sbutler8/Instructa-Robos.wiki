@@ -8,9 +8,9 @@
 # 2. Add feature to Arduino code base
 * ability for users to click button to add extended feature to code base of other user
 * form fields to add feature to existing code base include 
-  ** feature added
-  ** lines of code added or removed
-  ** optional video/photo
+  * feature added
+  * lines of code added or removed
+  * optional video/photo
 
 # 3. Upload photo or video to project
 * Be able to upload photo or video for project
