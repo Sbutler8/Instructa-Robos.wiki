@@ -15,22 +15,36 @@
 -------|----------|--------
 |`id` | integer serial | not null, primary key|
 |`name`| string | not null, unique|
-|`description` | textarea| not null|
-|`code` | textarea| not null|
+|`description` | text| not null|
+|`code` | text| not null|
+|`robotPicURL` | string| not null, unique|
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 |`userId`| integer | not null, foreign key|
-|`categoryId`| integer| not null, foreign key|
 
 *  `userId` references `Users`
-*  `categoryId` references `Categories`
+*  `Projects` belongsToMany `Categories`
 
 # Categories
 |column name| data type | details|
 -------|----------|--------
 |`id` | integer | not null, primary key|
-|`name`| string| not null|
-|`projectId`| integer| not null, foreign key|
+|`name`| string | not null, unique|
 
+# AddedFunctionalities
+|column name| data type | details|
+-------|----------|--------
+|`id` | integer | not null, primary key|
+|`name`| string | not null, unique|
+|`vidPic`| blob | null |
+|`projectId`| integer | not null, foreign key|
 *  `projectId` references `Projects`
-*  `Categories` hasMany `Projects`
+
+# CategoriesAndProjects
+|column name| data type | details|
+-------|----------|--------
+|`categoryId` | integer | not null, foreign key|
+|`projectId`| integer | not null,  foreign key|
+
+*  `categoryId` references `Categories`
+*  `projectId` references `Projects`
