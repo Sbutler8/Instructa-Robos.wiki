@@ -23,6 +23,7 @@
 |`userId`| integer | not null, foreign key|
 
 *  `userId` references `Users`
+*  `Projects` hasMany `AddedFunctionalities`
 *  `Projects` belongsToMany `Categories`
 
 # Categories
@@ -30,6 +31,7 @@
 -------|----------|--------
 |`id` | integer | not null, primary key|
 |`name`| string | not null, unique|
+*  `Categories` belongsToMany `Projects`
 
 # AddedFunctionalities
 |column name| data type | details|
