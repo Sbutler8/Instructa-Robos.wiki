@@ -45,6 +45,7 @@
 # CategoriesAndProjects
 |column name| data type | details|
 -------|----------|--------
+|`id` | integer | primary key|
 |`categoryId` | integer | not null, foreign key|
 |`projectId`| integer | not null,  foreign key|
 
