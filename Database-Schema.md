@@ -17,7 +17,7 @@
 |`name`| string | not null, unique|
 |`description` | text| not null|
 |`code` | text| not null|
-|`robotPicURL` | string| not null, unique|
+|`robotPicURL` | string(1000) | not null, unique|
 |`createdAt`| datetime| not null |
 |`updatedAt`| datetime| not null|
 |`userId`| integer | not null, foreign key|
