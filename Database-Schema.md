@@ -1,3 +1,4 @@
+![](https://github.com/Sbutler8/solo_project/blob/master/dbSchema.png)
 # Users
 |column name| data type | details|
 -------|----------|--------
